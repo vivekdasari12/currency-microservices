@@ -1,0 +1,7 @@
+.metadata/
+target/
+*.log
+.env
+.idea/
+.vscode/
+node_modules/
